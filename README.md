@@ -6,7 +6,7 @@
 
 <img src="assets/craft-video.svg" alt="Pixel-art workshop with a film-strip crate, a three-clip timeline and an encode meter board on a workbench, labelled CRAFT VIDEO" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-54-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-55-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-8-0ea5e9?style=for-the-badge)](#contents)
 [![Combined stars](https://img.shields.io/badge/combined_stars-1.27M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Video?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Video/stargazers)
@@ -40,11 +40,11 @@ Open-source tools can now cover a large part of a video-making workflow: program
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">54</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">55</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">8</span></h2>categories</td>
 <td align="center"><h2><span class="ev-est">1.27M</span></h2>combined GitHub stars</td>
 <td align="center"><h2><span class="ev-est">142.2k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">32/54</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">33/55</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">11</span></h2>languages</td>
 </tr>
 </table>
@@ -65,8 +65,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-17. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-17. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-17. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">1.27M</span>) and combined forks (<span class="ev-est">142.2k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (54 of 54 entries for stars, 54 of 54 for forks).
-- Pushed in the last 30 days (<span class="ev-est">32/54</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-18. The denominator is the number of entries for which a date was counted.
+- Combined stars (<span class="ev-est">1.27M</span>) and combined forks (<span class="ev-est">142.2k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (55 of 55 entries for stars, 55 of 55 for forks).
+- Pushed in the last 30 days (<span class="ev-est">33/55</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-18. The denominator is the number of entries for which a date was counted.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 
@@ -97,7 +97,7 @@ These category totals are ESTIMATE sums of the per-repository FACT star counts.
 pie showData
     title Combined GitHub stars by category
     "Programmatic and code-based video" : 272017
-    "Short-video automation" : 186195
+    "Short-video automation" : 186196
     "Captions, subtitles and dubbing" : 282384
     "FFmpeg, transcoding and media engines" : 138212
     "Cutting and assembly" : 159871
@@ -108,7 +108,7 @@ pie showData
 
 ### Licences
 
-![MIT](https://img.shields.io/badge/MIT-24-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-7-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-6-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-6-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-4-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-2-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-2-64748b?style=flat-square) ![BSD-2-Clause](https://img.shields.io/badge/BSD--2--Clause-1-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square) ![Unlicense](https://img.shields.io/badge/Unlicense-1-64748b?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-25-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-7-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-6-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-6-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-4-64748b?style=flat-square) ![LGPL-2.1](https://img.shields.io/badge/LGPL--2.1-2-64748b?style=flat-square) ![GPL-2.0](https://img.shields.io/badge/GPL--2.0-2-64748b?style=flat-square) ![BSD-2-Clause](https://img.shields.io/badge/BSD--2--Clause-1-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square) ![Unlicense](https://img.shields.io/badge/Unlicense-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it to make or publish video. Remotion uses a custom source-available licence rather than an OSI licence, and companies that are not eligible for the free licence need a paid company licence. Some trees, including FFmpeg, HandBrake and Cap, use a mix of licences. Where GitHub reported no standard SPDX licence but a licence file in the tree could be read, the entry text names it. Official Remotion templates in this snapshot have no licence file on GitHub.
 
@@ -131,6 +131,7 @@ Frameworks for writing a video in code, including React, TypeScript and Python t
 Pipelines that turn a topic, script or long-form video into short clips, often by calling external speech, language or stock-media APIs. They are not the video generation models listed in Awesome Craft VideoGen.
 
 - [AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) - Open-source tool that takes a long-form YouTube video and, using LLM highlight detection and Whisper transcription, cuts vertical short clips. It relies on external model APIs. The project previously lived at SamurAIGPT/AI-Youtube-Shorts-Generator. ![Stars](https://img.shields.io/github/stars/Anil-matcha/AI-Youtube-Shorts-Generator?style=flat-square&label=%E2%AD%90)
+- [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) - MIT-licensed MCP client for producing short videos with narration and captions from a brief through a metered Ace Data Cloud API. ![Stars](https://img.shields.io/github/stars/AceDataCloud/MaestroMCP?style=flat-square&label=%E2%AD%90)
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - Automation workflow that uses large AI models to generate a short video from a topic or keyword. ![Stars](https://img.shields.io/github/stars/harry0703/MoneyPrinterTurbo?style=flat-square&label=%E2%AD%90)
 - [NarratoAI](https://github.com/linyqh/NarratoAI) - Tool that uses large AI models to narrate and edit video in one workflow. ![Stars](https://img.shields.io/github/stars/linyqh/NarratoAI?style=flat-square&label=%E2%AD%90)
 - [OpenCreator](https://github.com/krillinai/OpenCreator) - Open-source AI workspace for creators that combines visual tools, reusable skills and agents for scripts, video, images, voice, translation and editing, and can run locally. The README says it was formerly known as KrillinAI. ![Stars](https://img.shields.io/github/stars/krillinai/OpenCreator?style=flat-square&label=%E2%AD%90)
