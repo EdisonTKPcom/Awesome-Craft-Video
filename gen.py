@@ -153,6 +153,11 @@ C = [
                 "Open-source tool that takes a long-form YouTube video and, using LLM highlight detection and Whisper transcription, cuts vertical short clips. It relies on external model APIs. The project previously lived at SamurAIGPT/AI-Youtube-Shorts-Generator.",
             ),
             (
+                "Maestro MCP",
+                "AceDataCloud/MaestroMCP",
+                "MIT-licensed MCP client for producing short videos with narration and captions from a brief through a metered Ace Data Cloud API.",
+            ),
+            (
                 "MoneyPrinterTurbo",
                 "harry0703/MoneyPrinterTurbo",
                 "Automation workflow that uses large AI models to generate a short video from a topic or keyword.",
